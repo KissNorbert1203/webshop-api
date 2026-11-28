@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Kovács Péter",
+    "email": "admin@webshop.hu",
+    "password": "Admin123!",
+    "role": "admin"
+  },
+  {
+    "name": "Szabó Anna",
+    "email": "anna.szabo@webshop.hu",
+    "password": "Dolgozo123!",
+    "role": "user"
+  },
+  {
+    "name": "Tóth Gábor",
+    "email": "gabor.toth@webshop.hu",
+    "password": "Raktar123!",
+    "role": "user"
+  },
+  {
+    "name": "Nagy Eszter",
+    "email": "eszter.nagy@webshop.hu",
+    "password": "Eszter123!",
+    "role": "admin"
+  }
+]

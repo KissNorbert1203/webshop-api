@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Varga Zsófia",
+    "email": "zsofia.varga@example.com",
+    "phone": "+36 30 123 4567",
+    "city": "Budapest",
+    "address": "Váci út 12."
+  },
+  {
+    "name": "Horváth Márk",
+    "email": "mark.horvath@example.com",
+    "phone": "+36 20 234 5678",
+    "city": "Debrecen",
+    "address": "Piac utca 45."
+  },
+  {
+    "name": "Kiss Dóra",
+    "email": "dora.kiss@example.com",
+    "phone": "+36 70 345 6789",
+    "city": "Szeged",
+    "address": "Tisza Lajos körút 8."
+  },
+  {
+    "name": "Molnár Bence",
+    "email": "bence.molnar@example.com",
+    "phone": "+36 30 456 7890",
+    "city": "Pécs",
+    "address": "Király utca 21."
+  },
+  {
+    "name": "Farkas Lilla",
+    "email": "lilla.farkas@example.com",
+    "phone": "+36 20 567 8901",
+    "city": "Győr",
+    "address": "Baross Gábor út 3."
+  },
+  {
+    "name": "Papp Ádám",
+    "email": "adam.papp@example.com",
+    "phone": "+36 70 678 9012",
+    "city": "Kecskemét",
+    "address": "Kossuth tér 14."
+  },
+  {
+    "name": "Balogh Réka",
+    "email": "reka.balogh@example.com",
+    "phone": "+36 30 789 0123",
+    "city": "Miskolc",
+    "address": "Széchenyi utca 30."
+  },
+  {
+    "name": "Simon Levente",
+    "email": "levente.simon@example.com",
+    "phone": "+36 20 890 1234",
+    "city": "Székesfehérvár",
+    "address": "Fő utca 9."
+  }
+]

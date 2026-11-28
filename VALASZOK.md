@@ -3,3 +3,5 @@
 2. Azért, hogy a User le tudja kérni az adatokat bárkiről, de a Customer ezt ne tudja megtenni.
 
 3. Ugyanúgy hiba nélkül lefut az npm run db:sync
+
+4. Mert a findOrCreate előbb keres az e-mail/név alapján, és csak akkor szúr be, ha nincs találat.

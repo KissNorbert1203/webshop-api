@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Vezeték nélküli egér",
+    "price": 6990,
+    "stock": 45,
+    "category": "Számítástechnika",
+    "description": "Ergonomikus, 2.4 GHz-es vezeték nélküli egér, 12 hónapos elemélettartammal."
+  },
+  {
+    "name": "Mechanikus billentyűzet",
+    "price": 24990,
+    "stock": 18,
+    "category": "Számítástechnika",
+    "description": "Magyar kiosztású, háttérvilágítású mechanikus billentyűzet kék kapcsolókkal."
+  },
+  {
+    "name": "USB-C töltőkábel 2 m",
+    "price": 2490,
+    "stock": 120,
+    "category": "Számítástechnika",
+    "description": "Erősített, fonott USB-C kábel gyorstöltéshez."
+  },
+  {
+    "name": "Bluetooth fejhallgató",
+    "price": 15990,
+    "stock": 30,
+    "category": "Hangtechnika",
+    "description": "Zajszűrős, összehajtható fejhallgató, akár 30 órás üzemidővel."
+  },
+  {
+    "name": "Hordozható hangszóró",
+    "price": 12990,
+    "stock": 25,
+    "category": "Hangtechnika",
+    "description": "Vízálló Bluetooth hangszóró, 10 órás üzemidő."
+  },
+  {
+    "name": "Kávéfőző kapszulás",
+    "price": 29990,
+    "stock": 12,
+    "category": "Háztartás",
+    "description": "Kompakt kapszulás kávéfőző 19 bar nyomással, 0.6 literes víztartállyal."
+  },
+  {
+    "name": "Rozsdamentes vízforraló",
+    "price": 8990,
+    "stock": 40,
+    "category": "Háztartás",
+    "description": "1.7 literes, 2200 W-os vízforraló automatikus kikapcsolással."
+  },
+  {
+    "name": "Túracipő",
+    "price": 32990,
+    "stock": 15,
+    "category": "Sport",
+    "description": "Vízálló, bokavédős túracipő, csúszásgátló talppal."
+  },
+  {
+    "name": "Jógamatrac",
+    "price": 7490,
+    "stock": 60,
+    "category": "Sport",
+    "description": "6 mm vastag, csúszásmentes jógamatrac hordszíjjal."
+  },
+  {
+    "name": "Hátizsák 25 literes",
+    "price": 14990,
+    "stock": 0,
+    "category": "Sport",
+    "description": "Könnyű, vízlepergető hátizsák laptoptartó rekesszel."
+  }
+]
