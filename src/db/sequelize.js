@@ -5,8 +5,8 @@ const sequelize = new Sequelize(config.database.name, config.database.user, conf
     host: config.database.host,
     port: config.database.port,
     dialect: 'mysql',
-    logging: config.database.logging ? (sql) => console.log('[SQL]', sql) : false,
-    define: {underscored: true}
+    pool: {max: 5, min: 0, acquire: 30000, idle: 10000},
+    logging: false,
 })
 
 module.exports = sequelize
