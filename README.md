@@ -1,1 +1,1 @@
-# webshop-api
+Projekt elindítása: projekt váza: könyvtárak létrehozása, csomagok letöltése, git-github-gitignore, .env
