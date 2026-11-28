@@ -22,6 +22,7 @@
   },
   "homepage": "https://github.com/KissNorbert1203/webshop-api#readme",
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "sequelize": "^6.37.8"
