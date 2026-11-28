@@ -2,7 +2,7 @@ require('dotenv').config()
 
 module.exports = {
     port: Number(process.env.APP_PORT) || 3000,
-    db: {
+    database: {
         host: process.env.MYSQL_HOST,
         port: Number(process.env.MYSQL_PORT) || 3306,
         name: process.env.MYSQL_DATABASE,

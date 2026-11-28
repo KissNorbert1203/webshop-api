@@ -1,11 +1,11 @@
 const {Sequelize} = require('sequelize');
 const config = require('../config')
 
-const sequelize = new Sequelize(config.db.name, config.db.user, config.db.password, {
-    host: config.db.host,
-    port: config.db.port,
+const sequelize = new Sequelize(config.database.name, config.database.user, config.database.password, {
+    host: config.database.host,
+    port: config.database.port,
     dialect: 'mysql',
-    logging: config.db.logging ? (sql) => console.log('[SQL]', sql) : false,
+    logging: config.database.logging ? (sql) => console.log('[SQL]', sql) : false,
     define: {underscored: true}
 })
 
